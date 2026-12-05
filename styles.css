@@ -1,0 +1,66 @@
+h1 {
+    color:tan;
+    font-weight: bold;
+}
+
+h2 {
+    color:orange;
+    font-weight: bold;
+}
+
+body {
+    margin: auto;
+    background-color: black;
+    column-gap: 20px;
+    line-height: 1.6;
+    display: block;
+}
+
+p, ol{
+    color:yellow;
+}
+
+
+#first-paragraph {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.second-paragraph {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+img {
+    margin-left: auto;
+    display: block;
+    margin-right: auto;
+    max-width: 40%;
+}
+
+nav > ul {
+    list-style: none;
+    background-color: tan;
+}
+
+nav li {
+    display: inline-block;
+    padding: 1.5em;
+    transition: 2s;
+}
+
+section li:nth-child(2n) {
+    color:hsl(20, 70% 70%);
+}
+
+nav li:hover {
+    background-color: hsl(200, 50%, 30%);
+    color: hsl(20, 70%, 70%);
+    transition: 2s;
+}
+
+a {
+  color: DeepSkyBlue; 
+}
+
+#resume-frame {
+    display: none;
+}
